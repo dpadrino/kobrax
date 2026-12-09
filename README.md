@@ -15,6 +15,7 @@
 - [AGENTS.md](AGENTS.md) — Reglas de ingeniería, stack tecnológico y principios no negociables para sesiones de IA.
 - [GEMINI.md](GEMINI.md) — Referencia rápida de contexto y proyectos relacionados.
 - [docs/ARQUITECTURA_Y_DECISIONES.md](docs/ARQUITECTURA_Y_DECISIONES.md) — Decisiones estratégicas, modelo comercial (fee 1.5%–2.5%), capacidades bancarias, política de retención de 60 días y agenda de reunión.
+- [docs/PLAN_DE_EJECUCION.md](docs/PLAN_DE_EJECUCION.md) — Plan de ejecución paso a paso por fases (checklist operativo desde Fase 0 hasta despliegue en producción).
 - [propuesta-authenology/Propuesta_Cobranza_Inteligente_Authenology.pdf](propuesta-authenology/Propuesta_Cobranza_Inteligente_Authenology.pdf) — Propuesta ejecutiva formal en PDF (**11 páginas tamaño Carta**, lista para impresión y presentación a Authenology C.A.).
 - [propuesta-authenology/generate_proposal.php](propuesta-authenology/generate_proposal.php) — Script PHP (DomPDF) para regenerar o ajustar el PDF tras la reunión.
 
