@@ -1,0 +1,22 @@
+# Plantilla Caddy (TLS 1.3 automático) para VPS Authenology C.A.
+
+api.cobranza.authenology.com {
+    reverse_proxy 127.0.0.1:8000
+}
+
+app.cobranza.authenology.com {
+    root * /var/www/core-bancario/frontend/dist
+    try_files {path} /index.html
+    file_server
+}
+
+demo.cobranza.authenology.com {
+    handle /api/* {
+        reverse_proxy 127.0.0.1:8000
+    }
+    handle {
+        root * /var/www/core-bancario/frontend/dist
+        try_files {path} /index.html
+        file_server
+    }
+}
